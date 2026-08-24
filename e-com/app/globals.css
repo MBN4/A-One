@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-offwhite: #F7F5F0;
+  --bg-offwhite-alt: #FAF8F4;
+  --surface: #FFFFFF;
+  --text-primary: #1F1F1F;
+  --text-muted: #6B6B6B;
+  --border: #E8E4DD;
+  --accent: #B98B82;
+  --button-dark: #222222;
+  --sale: #D64545;
+
+  /* Font-family CSS variables are injected by next/font in the root layout:
+     --font-inter (body) and --font-poppins (headings). Fallbacks below keep
+     text readable before the web fonts load / if they fail. */
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Arial, sans-serif;
+  --font-heading: var(--font-poppins), var(--font-inter), ui-sans-serif,
+    system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-offwhite);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Headings use the display font by default across the storefront. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+/* Clamp helpers for product titles (2-line clamp) without a plugin. */
+.line-clamp-1,
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.line-clamp-1 {
+  -webkit-line-clamp: 1;
+}
+.line-clamp-2 {
+  -webkit-line-clamp: 2;
+}
